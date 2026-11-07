@@ -19,26 +19,11 @@ step 2 chmod the bl4ck-wid0w file
 ```bash
 chmod +x bl4ck-wid0w
 ```
-step 3 install the dependencys 
-```bash
-/linuxmint/ubuntu/debian/kali/parrot
-sudo apt install tor postgresql
-arch/manjaro/artix/endevouros/blackarch
-sudo pacman -S tor postgresql
-fedora/
-sudo dnf install tor postgresql
-```
-step 4 enable them
-```bash
-systemd based systems
-sudo systemctl enable tor
-sudo systemctl enable postgresql
-```
-step 5 install the requirements via pip
+step 3 install the requirements via pip
 ```bash
 pip install -r requirements.txt --break-system-packages
 ```
-step 6 run the bl4ck wid0w file
+step 4 run the bl4ck wid0w file
 ```bash
 ./bl4ck-wid0w
 ```
