@@ -1,4 +1,4 @@
-version 2.1 just released today on November 7rd
+version 2.1 just released today on November 7th
 
 Whats new in bl4ck-wid0w beta 2.1
 added a exit number
