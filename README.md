@@ -1,9 +1,7 @@
-version 2.1 just released today on November 7th
+version 2.2 just released today on december 5th
 
-Whats new in bl4ck-wid0w beta 2.1
-added a exit number
-added new slogan > "it aint deadly until you put an hourglass on it"
-added a new mascot called wilson the black widow
+Whats new in bl4ck-wid0w beta 2.2
+added new a font to the bl4ck wid0w title
 
 spectrumV2 does not belong to me
 
