@@ -7,7 +7,7 @@ added a new mascot called wilson the black widow
 
 spectrumV2 does not belong to me
 
-<img width="1920" height="1080" alt="Screenshot_2026-11-07_06-28-40" src="https://github.com/user-attachments/assets/cb2735b5-9298-4f7f-8c0a-b8c6af56d271" />
+<img width="1920" height="1044" alt="Screenshot_2026-12-05_22-44-45" src="https://github.com/user-attachments/assets/879acdbd-4870-4712-ad76-44c367c0b0d7" />
 Bl4ck-wid0w is a fork of cyberdoor on github so it has the same features but 2 new things one of them is a tribute to something.........
 anyways to install Bl4ck-wid0w here are the instructions below
 
