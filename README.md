@@ -15,15 +15,19 @@ step 1 git clone
 ```bash
 git clone https://github.com/gorephoria1/Bl4ck-wid0w.git
 ```
-step 2 chmod the bl4ck-wid0w file
+step 2 change directorys to the bl4ck-wid0w folder
+```bash
+cd bl4ck-wid0w
+```
+step 3 chmod the bl4ck-wid0w file
 ```bash
 chmod +x bl4ck-wid0w
 ```
-step 3 install the requirements via pip
+step 4 install the requirements via pip
 ```bash
 pip install -r requirements.txt --break-system-packages
 ```
-step 4 run the bl4ck wid0w file
+step 5 run the bl4ck wid0w file
 ```bash
 ./bl4ck-wid0w
 ```
